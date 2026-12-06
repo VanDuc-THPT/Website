@@ -1,0 +1,89 @@
+/* ===== GPLX Việt Nam — Theme tokens ===== */
+:root {
+  --color-primary: #0b3d91;
+  --color-primary-dark: #082a66;
+  --color-primary-light: #e8eefc;
+  --color-accent: #1657c7;
+
+  --color-bg: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-surface-alt: #eef1f7;
+  --color-border: #e1e5ee;
+
+  --color-text: #15213b;
+  --color-text-muted: #5b6477;
+  --color-text-inverse: #ffffff;
+
+  --color-correct: #1b8a4b;
+  --color-correct-bg: #e7f7ee;
+  --color-wrong: #d9342b;
+  --color-wrong-bg: #fdeceb;
+  --color-warning: #c98a00;
+  --color-warning-bg: #fff6e0;
+  --color-liet: #b00020;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.10);
+
+  --nav-height: 60px;
+  --bottom-nav-height: 64px;
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --color-primary: #3d7bff;
+  --color-primary-dark: #2a5fd6;
+  --color-primary-light: #16213f;
+  --color-accent: #5c8dff;
+
+  --color-bg: #0f1420;
+  --color-surface: #171d2d;
+  --color-surface-alt: #1e2638;
+  --color-border: #2a3348;
+
+  --color-text: #e8ecf5;
+  --color-text-muted: #9aa4bd;
+  --color-text-inverse: #0f1420;
+
+  --color-correct: #3ddc84;
+  --color-correct-bg: #0e2a1c;
+  --color-wrong: #ff6b63;
+  --color-wrong-bg: #2e1414;
+  --color-warning: #ffc24b;
+  --color-warning-bg: #2e2206;
+  --color-liet: #ff5f6d;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.45);
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    --color-primary: #3d7bff;
+    --color-primary-dark: #2a5fd6;
+    --color-primary-light: #16213f;
+    --color-accent: #5c8dff;
+    --color-bg: #0f1420;
+    --color-surface: #171d2d;
+    --color-surface-alt: #1e2638;
+    --color-border: #2a3348;
+    --color-text: #e8ecf5;
+    --color-text-muted: #9aa4bd;
+    --color-text-inverse: #0f1420;
+    --color-correct: #3ddc84;
+    --color-correct-bg: #0e2a1c;
+    --color-wrong: #ff6b63;
+    --color-wrong-bg: #2e1414;
+    --color-warning: #ffc24b;
+    --color-warning-bg: #2e2206;
+    --color-liet: #ff5f6d;
+    color-scheme: dark;
+  }
+}
