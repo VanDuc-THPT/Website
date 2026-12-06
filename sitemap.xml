@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Lưu ý: đây là ứng dụng một trang (SPA) dùng hash router (#/...), nên các
+  "trang con" như #/thi-thu, #/bien-bao không phải là URL riêng biệt mà công
+  cụ tìm kiếm có thể lập chỉ mục độc lập — chỉ trang gốc dưới đây mới cần có
+  trong sitemap. Hãy THAY "https://ten-nguoi-dung.github.io/gplx-viet-nam/"
+  bằng địa chỉ GitHub Pages thực tế của bạn trước khi triển khai.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://ten-nguoi-dung.github.io/gplx-viet-nam/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
